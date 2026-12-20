@@ -5,7 +5,7 @@
       "value": "en",
       "domain": "reanime.cz",
       "path": "/",
-      "expires": 1832313058.972401,
+      "expires": 1832336126.439219,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -17,7 +17,7 @@
       "localStorage": [
         {
           "name": "project_r_guest",
-          "value": "173a9010-94c0-4109-b47a-ebff39bd88ae"
+          "value": "59e3c040-06d6-437e-9976-3e9e1618e683"
         }
       ]
     }
